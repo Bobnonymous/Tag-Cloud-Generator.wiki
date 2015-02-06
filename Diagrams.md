@@ -1,0 +1,1 @@
+![Use Case 1](https://github.com/Bobnonymous/Tag-Cloud-Generator/blob/master/Team%20Project%20Logo%20(Phantom)/Use%20Case%201.PNG)
